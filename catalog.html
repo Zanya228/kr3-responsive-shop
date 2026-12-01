@@ -7,20 +7,21 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Учебный интернет-магазин">
   <meta property="og:description" content="Учебный frontend-проект интернет-магазина.">
-  <meta property="og:image" content="https://username.github.io/kr1-html-css-shop/images/preview.jpg">
   <title>Каталог товаров — Учебный интернет-магазин</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
   <script src="js/main.js" defer></script>
 </head>
-<body>
+<body id="top">
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">ShopProject</a>
+      <a class="site-header__logo" href="index.html">Техника.есть</a>
 
       <nav class="site-nav" aria-label="Основная навигация">
         <ul class="site-nav__list">
           <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
           <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
@@ -74,11 +75,11 @@
       </aside>
 
       <section class="catalog-layout__products">
-        <h2 class="catalog-layout__title">Список товаров</h2>
+        <h1 class="catalog-layout__title">Каталог товаров</h1>
 
         <div class="products-grid">
           <article class="product-card">
-            <img class="product-card__image" src="images/product-1.webp" alt="Консоль Sony PlayStation 5 Slim 825GB" width="600" height="800" loading="lazy">
+            <img class="product-card__image" src="images/product-1-320.jpg" srcset="images/product-1-320.jpg 320w, images/product-1-600.jpg 600w" sizes="(min-width: 1200px) 223px, (min-width: 1024px) calc((100vw - 440px) / 2), (min-width: 768px) calc((100vw - 156px) / 2), calc(100vw - 66px)" alt="Консоль Sony PlayStation 5 Slim 825GB" width="600" height="800" loading="lazy" decoding="async">
             <h3 class="product-card__title">Консоль Sony PlayStation 5 Slim 825GB</h3>
             <p class="product-card__description">Компактная игровая консоль с SSD 825 ГБ, поддержкой 4K/8K, HDR и контроллером DualSense.</p>
             <p class="product-card__price">Цена: 84999 руб.</p>
@@ -90,7 +91,7 @@
           </article>
 
           <article class="product-card">
-            <img class="product-card__image" src="images/product-2.webp" alt="Ноутбук Redmi Book 14 2024 i5-13420H/16GB+1TB" width="620" height="620" loading="lazy">
+            <img class="product-card__image" src="images/product-2-320.jpg" srcset="images/product-2-320.jpg 320w, images/product-2-600.jpg 600w" sizes="(min-width: 1200px) 223px, (min-width: 1024px) calc((100vw - 440px) / 2), (min-width: 768px) calc((100vw - 156px) / 2), calc(100vw - 66px)" alt="Ноутбук Redmi Book 14 2024 i5-13420H/16GB+1TB" width="600" height="600" loading="lazy" decoding="async">
             <h3 class="product-card__title">Ноутбук Redmi Book 14 2024 i5-13420H/16GB+1TB</h3>
             <p class="product-card__description">16″ QHD 120 Гц, AMD Ryzen 5 7640HS, 16 ГБ RAM, SSD 1 ТБ, металлический корпус, без ОС.</p>
             <p class="product-card__price">Цена: 75999 руб.</p>
@@ -102,7 +103,7 @@
           </article>
 
           <article class="product-card">
-            <img class="product-card__image" src="images/product-3.jpg" alt="Наушники беспроводные Apple AirPods Pro 3" width="870" height="870" loading="lazy">
+            <img class="product-card__image" src="images/product-3-320.jpg" srcset="images/product-3-320.jpg 320w, images/product-3-600.jpg 600w" sizes="(min-width: 1200px) 223px, (min-width: 1024px) calc((100vw - 440px) / 2), (min-width: 768px) calc((100vw - 156px) / 2), calc(100vw - 66px)" alt="Наушники беспроводные Apple AirPods Pro 3" width="600" height="600" loading="lazy" decoding="async">
             <h3 class="product-card__title">Наушники беспроводные Apple AirPods Pro 3</h3>
             <p class="product-card__description">TWS-наушники с улучшенным ANC, датчиком пульса, защитой IP57 и автономностью до 8 часов.</p>
             <p class="product-card__price">Цена: 34990 руб.</p>
@@ -191,7 +192,7 @@
         </select>
       </div>
 
-      <div class="order-form__field">
+      <div class="order-form__field order-form__field--wide">
         <label class="order-form__label" for="order-comment">Комментарий</label>
         <textarea
           class="order-form__textarea"
@@ -202,7 +203,7 @@
         ></textarea>
       </div>
 
-      <div class="order-form__field order-form__field--checkbox">
+      <div class="order-form__field order-form__field--checkbox order-form__field--wide">
         <label class="order-form__checkbox-label">
           <input
             class="order-form__checkbox"
@@ -222,8 +223,8 @@
     </form>
   </dialog>
 
-  <p class="success-message" id="success-message" hidden>
-    Форма успешно отправлена!
+  <p class="success-message" id="success-message" role="status" tabindex="-1" hidden>
+    Заявка проверена. Это учебная форма: данные на сервер не отправляются.
   </p>
 
   <a class="scroll-top" href="#top" aria-label="Наверх">↑</a>

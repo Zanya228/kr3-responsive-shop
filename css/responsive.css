@@ -1,0 +1,73 @@
+/* ПР №12. Mobile First: базовые правила для телефона, затем min-width. */
+html { scroll-padding-top: 24px; }
+body { overflow-wrap: anywhere; }
+img, picture { display: block; max-width: 100%; }
+img { height: auto; }
+.page { padding: 16px; }
+.site-header { position: static; padding: 16px; }
+.site-header__inner { max-width: var(--container-width); flex-direction: column; align-items: stretch; }
+.site-header__logo { align-self: flex-start; min-height: 44px; display: flex; align-items: center; }
+.site-nav__list { flex-direction: column; align-items: stretch; gap: 4px; }
+.site-nav__link { display: flex; align-items: center; min-height: 44px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 20px; }
+.hero__title { font-size: clamp(1.75rem, 3vw, 2.5rem); line-height: 1.2; }
+.hero__content, .hero__picture { min-width: 0; }
+.hero__image { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: white; border-radius: 8px; }
+.products-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.product-card__image { padding: 0; }
+.product-card, .catalog-layout__products, .product-details > * { min-width: 0; }
+.catalog-layout { grid-template-columns: minmax(0, 1fr); grid-template-areas: "filters" "products"; }
+.catalog-filters { position: static; max-height: none; overflow: visible; }
+.catalog-filters__group { min-width: 0; }
+.catalog-filters__input { min-height: 44px; }
+.catalog-filters__label:has(input) { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.product-details { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.product-details__gallery { padding: 16px; }
+.product-details__image { max-height: 420px; }
+.product-details__actions, .order-form__actions { flex-wrap: wrap; }
+.button { min-height: 44px; text-align: center; }
+.order-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.order-form__field { min-width: 0; margin: 0; }
+.order-form__field--wide, .order-form__actions { grid-column: 1 / -1; }
+.order-form__input, .order-form__select, .order-form__textarea { min-width: 0; max-width: 100%; min-height: 44px; font-size: 1rem; }
+.order-form__textarea { min-height: 120px; resize: vertical; }
+.order-form__checkbox-label { min-height: 44px; }
+.order-form__checkbox { flex-shrink: 0; width: 20px; height: 20px; }
+.order-form__actions { margin-top: 0; }
+.order-page { max-width: 800px; }
+.order-dialog { width: min(calc(100% - 32px), 560px); max-width: none; max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); overflow: auto; padding: 20px; }
+body:has(.order-dialog[open]) { overflow: hidden; }
+.table-wrapper { width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrapper:focus-visible { outline: 2px solid var(--color-primary-text); outline-offset: 3px; }
+.product-table { min-width: 640px; }
+.product-table th, .product-table td { padding: 12px; }
+.site-footer { padding: 24px 80px 24px 16px; }
+.scroll-top { position: static; margin: 16px 16px 16px auto; z-index: 90; }
+body:has(.order-dialog[open]) .scroll-top { visibility: hidden; }
+@media (min-width: 768px) {
+  .page { padding: 32px; }
+  .site-header { padding: 16px 32px; }
+  .site-header__inner { flex-direction: row; align-items: center; }
+  .site-nav__list { flex-direction: row; flex-wrap: wrap; }
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding: 32px; align-items: center; }
+  .hero__image { aspect-ratio: 3 / 2; }
+  .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .product-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .site-footer { padding: 32px 96px 32px 32px; }
+  .scroll-top { position: fixed; right: 24px; bottom: 24px; margin: 0; }
+}
+@media (min-width: 1024px) {
+  html { scroll-padding-top: 104px; }
+  .site-header { position: sticky; top: 0; }
+  .catalog-layout { grid-template-columns: 260px minmax(0, 1fr); grid-template-areas: "filters products"; }
+  .catalog-filters { position: sticky; top: 104px; max-height: calc(100dvh - 128px); overflow-y: auto; }
+  .products-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .catalog-layout .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .catalog-layout .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

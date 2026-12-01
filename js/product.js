@@ -68,7 +68,10 @@ document.querySelector('.product-details__price').textContent = product.price;
 document.getElementById('product-description').textContent = product.description;
 
 const productImage = document.querySelector('.product-details__image');
-productImage.src = product.image;
+const imageBase = product.image.replace(/\.[^.]+$/, '');
+productImage.sizes = '(min-width: 1200px) 500px, (min-width: 768px) calc((100vw - 164px) / 2), calc(100vw - 66px)';
+productImage.srcset = `${imageBase}-320.jpg 320w, ${imageBase}-600.jpg 600w`;
+productImage.src = `${imageBase}-600.jpg`;
 productImage.alt = product.title;
 productImage.width = product.imageWidth;
 productImage.height = product.imageHeight;
