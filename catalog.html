@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/responsive.css">
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/catalog.js" defer></script>
 </head>
 <body id="top">
   <header class="site-header">
@@ -43,44 +44,47 @@
         <h2 class="catalog-filters__title">Фильтры</h2>
 
         <form class="catalog-filters__form" action="#" method="get">
-          <fieldset class="catalog-filters__group">
-            <legend class="catalog-filters__legend">Категория</legend>
-
-            <label class="catalog-filters__label">
-              <input class="catalog-filters__checkbox" type="checkbox" name="category" value="all">
-              Все товары
-            </label>
-
-            <label class="catalog-filters__label">
-              <input class="catalog-filters__checkbox" type="checkbox" name="category" value="popular">
-              Популярные
-            </label>
-
-            <label class="catalog-filters__label">
-              <input class="catalog-filters__checkbox" type="checkbox" name="category" value="new">
-              Новинки
-            </label>
-          </fieldset>
-
+          <label for="catalog-search">Поиск товара</label>
+          <input class="catalog-filters__input" id="catalog-search" type="search" placeholder="Название или описание">
+          <label for="catalog-category">Категория</label>
+          <select class="catalog-filters__input" id="catalog-category">
+            <option value="">Все категории</option>
+            <option value="ps5">Игровые консоли</option>
+            <option value="laptop">Ноутбуки</option>
+            <option value="airpods">Наушники</option>
+          </select>
           <fieldset class="catalog-filters__group">
             <legend class="catalog-filters__legend">Цена</legend>
 
             <label class="catalog-filters__label" for="price-from">От</label>
-            <input class="catalog-filters__input" id="price-from" name="price-from" type="number" min="0" placeholder="0">
+            <input class="catalog-filters__input" id="price-from" name="price-from" type="number" min="0" step="0.01" placeholder="0">
 
             <label class="catalog-filters__label" for="price-to">До</label>
-            <input class="catalog-filters__input" id="price-to" name="price-to" type="number" min="0" placeholder="5000">
+            <input class="catalog-filters__input" id="price-to" name="price-to" type="number" min="0" step="0.01" placeholder="100000">
           </fieldset>
 
+          <label for="catalog-sort">Сортировка</label>
+          <select class="catalog-filters__input" id="catalog-sort">
+            <option value="default">По умолчанию</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+            <option value="title">По названию</option>
+          </select>
+          <label class="catalog-filters__label"><input id="favorites-only" type="checkbox"> Только избранное</label>
           <button class="button button--primary" type="submit">Применить</button>
+          <button class="button button--secondary" type="reset">Сбросить</button>
+          <p id="catalog-error" role="alert" hidden></p>
+          <p id="favorites-status" role="status"></p>
         </form>
       </aside>
 
       <section class="catalog-layout__products">
         <h2 class="catalog-layout__title">Список товаров</h2>
+        <p id="catalog-count" role="status" aria-live="polite"></p>
+        <p id="catalog-empty" hidden>Ничего не найдено. Измените условия или нажмите «Сбросить».</p>
 
         <div class="products-grid">
-          <article class="product-card">
+          <article class="product-card" data-id="ps5">
             <img class="product-card__image" src="images/product-1-320.jpg" srcset="images/product-1-320.jpg 320w, images/product-1-600.jpg 600w" sizes="(min-width: 1200px) 223px, (min-width: 1024px) calc((100vw - 440px) / 2), (min-width: 768px) calc((100vw - 156px) / 2), calc(100vw - 66px)" alt="Консоль Sony PlayStation 5 Slim 825GB" width="600" height="800" loading="lazy" decoding="async">
             <h3 class="product-card__title">Консоль Sony PlayStation 5 Slim 825GB</h3>
             <p class="product-card__description">Компактная игровая консоль с SSD 825 ГБ, поддержкой 4K/8K, HDR и контроллером DualSense.</p>
@@ -89,10 +93,11 @@
             <div class="product-card__actions">
               <button class="button button--primary product-card__button" type="button" data-product="Консоль Sony PlayStation 5 Slim 825GB">Заказать</button>
               <a class="button button--secondary" href="product.html?id=ps5">Подробнее</a>
+              <button class="button button--secondary favorite-button" type="button" data-favorite="ps5" aria-pressed="false">♡ В избранное</button>
             </div>
           </article>
 
-          <article class="product-card">
+          <article class="product-card" data-id="laptop">
             <img class="product-card__image" src="images/product-2-320.jpg" srcset="images/product-2-320.jpg 320w, images/product-2-600.jpg 600w" sizes="(min-width: 1200px) 223px, (min-width: 1024px) calc((100vw - 440px) / 2), (min-width: 768px) calc((100vw - 156px) / 2), calc(100vw - 66px)" alt="Ноутбук Redmi Book 14 2024 i5-13420H/16GB+1TB" width="600" height="600" loading="lazy" decoding="async">
             <h3 class="product-card__title">Ноутбук Redmi Book 14 2024 i5-13420H/16GB+1TB</h3>
             <p class="product-card__description">16″ QHD 120 Гц, AMD Ryzen 5 7640HS, 16 ГБ RAM, SSD 1 ТБ, металлический корпус, без ОС.</p>
@@ -101,10 +106,11 @@
             <div class="product-card__actions">
               <button class="button button--primary product-card__button" type="button" data-product="Ноутбук Redmi Book 14 2024 i5-13420H/16GB+1TB">Заказать</button>
               <a class="button button--secondary" href="product.html?id=laptop">Подробнее</a>
+              <button class="button button--secondary favorite-button" type="button" data-favorite="laptop" aria-pressed="false">♡ В избранное</button>
             </div>
           </article>
 
-          <article class="product-card">
+          <article class="product-card" data-id="airpods">
             <img class="product-card__image" src="images/product-3-320.jpg" srcset="images/product-3-320.jpg 320w, images/product-3-600.jpg 600w" sizes="(min-width: 1200px) 223px, (min-width: 1024px) calc((100vw - 440px) / 2), (min-width: 768px) calc((100vw - 156px) / 2), calc(100vw - 66px)" alt="Наушники беспроводные Apple AirPods Pro 3" width="600" height="600" loading="lazy" decoding="async">
             <h3 class="product-card__title">Наушники беспроводные Apple AirPods Pro 3</h3>
             <p class="product-card__description">TWS-наушники с улучшенным ANC, датчиком пульса, защитой IP57 и автономностью до 8 часов.</p>
@@ -113,6 +119,7 @@
             <div class="product-card__actions">
               <button class="button button--primary product-card__button" type="button" data-product="Наушники беспроводные Apple AirPods Pro 3">Заказать</button>
               <a class="button button--secondary" href="product.html?id=airpods">Подробнее</a>
+              <button class="button button--secondary favorite-button" type="button" data-favorite="airpods" aria-pressed="false">♡ В избранное</button>
             </div>
           </article>
 
