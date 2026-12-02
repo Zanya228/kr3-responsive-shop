@@ -1,4 +1,3 @@
-/* ПР №12. Mobile First: базовые правила для телефона, затем min-width. */
 html { scroll-padding-top: 24px; }
 body { overflow-wrap: anywhere; }
 img, picture { display: block; max-width: 100%; }

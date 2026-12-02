@@ -1,0 +1,1047 @@
+{
+  "date": "2026-12-02",
+  "browser": "Microsoft Edge headless",
+  "widths": [
+    320,
+    360,
+    430,
+    768,
+    1024,
+    1200,
+    1440
+  ],
+  "viewportHeight": 800,
+  "deviceScaleFactor": 1,
+  "layout": [
+    {
+      "width": 320,
+      "page": "index.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 233,
+          "src": "hero-mobile.jpg"
+        },
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-1-320.jpg"
+        },
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-3-320.jpg"
+        },
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-2-320.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 320,
+      "page": "catalog.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-1-320.jpg"
+        },
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-2-320.jpg"
+        },
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-3-320.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 320,
+      "page": "product.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-1-320.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 273
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 320,
+      "page": "product.html?id=laptop",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-2-320.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 273
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 320,
+      "page": "product.html?id=airpods",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 239,
+          "src": "product-3-320.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 273
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 320,
+      "page": "order.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 320,
+      "page": "contacts.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 360,
+      "page": "index.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 273,
+          "src": "hero-mobile.jpg"
+        },
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-1-320.jpg"
+        },
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-3-320.jpg"
+        },
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-2-320.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 360,
+      "page": "catalog.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-1-320.jpg"
+        },
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-2-320.jpg"
+        },
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-3-320.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 360,
+      "page": "product.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-1-320.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 313
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 360,
+      "page": "product.html?id=laptop",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-2-320.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 313
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 360,
+      "page": "product.html?id=airpods",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 279,
+          "src": "product-3-320.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 313
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 360,
+      "page": "order.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 360,
+      "page": "contacts.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 430,
+      "page": "index.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 343,
+          "src": "hero-mobile.jpg"
+        },
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-3-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 430,
+      "page": "catalog.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-2-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 430,
+      "page": "product.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-1-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 383
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 430,
+      "page": "product.html?id=laptop",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 383
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 430,
+      "page": "product.html?id=airpods",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 349,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": true,
+        "width": 383
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 430,
+      "page": "order.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 430,
+      "page": "contacts.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 300.5,
+          "src": "hero-tablet.jpg"
+        },
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-3-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 768,
+      "page": "catalog.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-2-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 768,
+      "page": "product.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-1-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 689
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 768,
+      "page": "product.html?id=laptop",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 689
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 768,
+      "page": "product.html?id=airpods",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 298.5,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 689
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 768,
+      "page": "order.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 768,
+      "page": "contacts.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 428.5,
+          "src": "hero-tablet.jpg"
+        },
+        {
+          "ok": true,
+          "w": 265,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 265,
+          "src": "product-3-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 265,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1024,
+      "page": "catalog.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 284.5,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 284.5,
+          "src": "product-2-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 284.5,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1024,
+      "page": "product.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 426.5,
+          "src": "product-1-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 945
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1024,
+      "page": "product.html?id=laptop",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 426.5,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 945
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1024,
+      "page": "product.html?id=airpods",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 426.5,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 945
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1024,
+      "page": "order.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 1024,
+      "page": "contacts.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 1200,
+      "page": "index.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 506,
+          "src": "hero-desktop.jpg"
+        },
+        {
+          "ok": true,
+          "w": 316.65625,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 316.671875,
+          "src": "product-3-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 316.65625,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1200,
+      "page": "catalog.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 222,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 222,
+          "src": "product-2-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 222,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1200,
+      "page": "product.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 504,
+          "src": "product-1-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 1100
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1200,
+      "page": "product.html?id=laptop",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 504,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 1100
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1200,
+      "page": "product.html?id=airpods",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 504,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 1100
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1200,
+      "page": "order.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 1200,
+      "page": "contacts.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 506,
+          "src": "hero-desktop.jpg"
+        },
+        {
+          "ok": true,
+          "w": 316.65625,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 316.671875,
+          "src": "product-3-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 316.65625,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1440,
+      "page": "catalog.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 222,
+          "src": "product-1-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 222,
+          "src": "product-2-600.jpg"
+        },
+        {
+          "ok": true,
+          "w": 222,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": null,
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1440,
+      "page": "product.html",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 504,
+          "src": "product-1-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 1100
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1440,
+      "page": "product.html?id=laptop",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 504,
+          "src": "product-2-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 1100
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1440,
+      "page": "product.html?id=airpods",
+      "overflow": false,
+      "images": [
+        {
+          "ok": true,
+          "w": 504,
+          "src": "product-3-600.jpg"
+        }
+      ],
+      "table": {
+        "scroll": false,
+        "width": 1100
+      },
+      "modal": {
+        "open": true,
+        "overflow": false,
+        "inViewport": true
+      }
+    },
+    {
+      "width": 1440,
+      "page": "order.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    },
+    {
+      "width": 1440,
+      "page": "contacts.html",
+      "overflow": false,
+      "images": [],
+      "table": null,
+      "modal": null
+    }
+  ],
+  "forms": [
+    {
+      "width": 320,
+      "page": "/order.html",
+      "invalid": 5,
+      "success": true,
+      "dialogClosed": true,
+      "tableScrollable": null
+    },
+    {
+      "width": 320,
+      "page": "/product.html",
+      "invalid": 5,
+      "success": true,
+      "dialogClosed": true,
+      "tableScrollable": true
+    },
+    {
+      "width": 768,
+      "page": "/order.html",
+      "invalid": 5,
+      "success": true,
+      "dialogClosed": true,
+      "tableScrollable": null
+    },
+    {
+      "width": 768,
+      "page": "/product.html",
+      "invalid": 5,
+      "success": true,
+      "dialogClosed": true,
+      "tableScrollable": true
+    },
+    {
+      "width": 1440,
+      "page": "/order.html",
+      "invalid": 5,
+      "success": true,
+      "dialogClosed": true,
+      "tableScrollable": null
+    },
+    {
+      "width": 1440,
+      "page": "/product.html",
+      "invalid": 5,
+      "success": true,
+      "dialogClosed": true,
+      "tableScrollable": true
+    }
+  ]
+}

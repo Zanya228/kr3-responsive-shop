@@ -1,9 +1,5 @@
-/* ===============================
-   1. Переменные проекта
-   =============================== */
-
 :root {
-  /* Основные цвета проекта */
+  
   --color-bg: #f6f0e4;
   --color-text: #222222;
   --color-muted: #666666;
@@ -15,30 +11,23 @@
   --color-surface: #efe6d4;
   --color-surface-accent: #e9f4dc;
   --color-danger: #b00020;
-  --color-success: #168a2f;
+  --color-success: #116b25;
   --color-success-bg: #eefaf0;
   --color-white: #ffffff;
 
-  /* Отступы */
   --space-xs: 4px;
   --space-sm: 8px;
   --space-md: 16px;
   --space-lg: 24px;
   --space-xl: 32px;
 
-  /* Скругления */
   --radius-sm: 6px;
   --radius-md: 8px;
   --radius-lg: 12px;
 
-  /* Размеры */
   --container-width: 1100px;
   --header-height: 88px;
 }
-
-/* ===============================
-   2. Базовые стили
-   =============================== */
 
 * {
   box-sizing: border-box;
@@ -74,16 +63,10 @@ a:focus-visible {
   outline-offset: 4px;
 }
 
-/* ===============================
-   3. Макет страницы
-   =============================== */
-
-/* Основное содержимое страницы */
 .page {
   padding: var(--space-lg);
 }
 
-/* Универсальный раздел страницы */
 .section {
   max-width: var(--container-width);
   margin: 0 auto var(--space-xl);
@@ -93,25 +76,17 @@ a:focus-visible {
   margin-top: 0;
 }
 
-/* ===============================
-   4. Шапка и навигация
-   =============================== */
-
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 100; /* шапка всегда поверх содержимого страницы */
+  z-index: 100; 
   padding: var(--space-lg);
   background-color: var(--color-surface);
 }
 
-/*
-  Ограничиваем ширину содержимого шапки,
-  чтобы оно не растягивалось слишком сильно на широких экранах.
-*/
 .site-header__inner {
   display: flex;
-  flex-wrap: wrap; /* на узких экранах меню переносится под название */
+  flex-wrap: wrap; 
   justify-content: space-between;
   align-items: center;
   gap: var(--space-md);
@@ -154,15 +129,10 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-/* Активный пункт меню — текущая страница */
 .site-nav__link--active {
   color: var(--color-on-primary);
   background-color: var(--color-primary);
 }
-
-/* ===============================
-   5. Хлебные крошки
-   =============================== */
 
 .breadcrumbs {
   display: flex;
@@ -174,7 +144,6 @@ a:focus-visible {
   color: var(--color-muted);
 }
 
-/* Кнопка-стрелка «назад» слева от крошек */
 .breadcrumbs__back {
   color: var(--color-primary-text);
   font-size: 18px;
@@ -196,7 +165,6 @@ a:focus-visible {
   list-style: none;
 }
 
-/* Разделитель ставится перед каждым пунктом, кроме первого */
 .breadcrumbs__item + .breadcrumbs__item::before {
   content: "/";
   margin: 0 var(--space-xs);
@@ -210,10 +178,6 @@ a:focus-visible {
 .breadcrumbs__current {
   color: var(--color-text);
 }
-
-/* ===============================
-   6. Кнопки
-   =============================== */
 
 .button {
   display: inline-block;
@@ -230,7 +194,6 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-/* Основная кнопка */
 .button--primary {
   color: var(--color-on-primary);
   background-color: var(--color-primary);
@@ -241,7 +204,6 @@ a:focus-visible {
   background-color: var(--color-primary-dark);
 }
 
-/* Второстепенная кнопка */
 .button--secondary {
   color: var(--color-primary-text);
   background-color: transparent;
@@ -253,7 +215,6 @@ a:focus-visible {
   background-color: var(--color-primary);
 }
 
-/* Отключённая кнопка */
 .button:disabled,
 .button--disabled {
   opacity: 0.6;
@@ -289,10 +250,6 @@ a:focus-visible {
   outline: 2px solid var(--color-primary);
   outline-offset: 3px;
 }
-
-/* ===============================
-   7. Главная страница
-   =============================== */
 
 .hero {
   max-width: var(--container-width);
@@ -340,7 +297,6 @@ a:focus-visible {
   color: var(--color-text);
 }
 
-/* Блок частых вопросов: раскрывающиеся пункты на <details> */
 .faq__item {
   margin-bottom: var(--space-sm);
   border: 1px solid var(--color-border);
@@ -374,11 +330,6 @@ a:focus-visible {
   color: var(--color-text);
 }
 
-/* ===============================
-   8. Товары
-   =============================== */
-
-/* Сетка товаров отвечает только за расположение карточек */
 .products-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -399,13 +350,12 @@ a:focus-visible {
   border-color: var(--color-primary);
 }
 
-/* Фото товара: белая подложка, чтобы снимки на белом фоне не выглядели «вырезанными» */
 .product-card__image {
   display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 1 / 1;
-  object-fit: contain; /* фото любых пропорций вписывается целиком */
+  object-fit: contain; 
   padding: var(--space-md);
   margin-bottom: var(--space-xs);
   border-radius: var(--radius-sm);
@@ -431,13 +381,11 @@ a:focus-visible {
   color: var(--color-danger);
 }
 
-/* Кнопка прижимается к нижней части карточки */
 .product-card__button {
   margin-top: auto;
   align-self: flex-start;
 }
 
-/* Кнопки «Заказать» и «Подробнее» в карточке каталога */
 .product-card__actions {
   display: flex;
   flex-wrap: wrap;
@@ -445,17 +393,12 @@ a:focus-visible {
   margin-top: auto;
 }
 
-/* Две кнопки делят строку поровну; в узкой карточке переносятся друг под друга */
 .product-card__actions .button {
   flex: 1 1 auto;
   margin-top: 0;
   padding-inline: var(--space-sm);
   text-align: center;
 }
-
-/* ===============================
-   9. Каталог
-   =============================== */
 
 .catalog-layout {
   max-width: var(--container-width);
@@ -520,10 +463,6 @@ a:focus-visible {
   font: inherit;
 }
 
-/* ===============================
-   10. Контакты
-   =============================== */
-
 .contacts-list {
   padding-left: var(--space-lg);
 }
@@ -531,10 +470,6 @@ a:focus-visible {
 .contacts-list__item {
   margin-bottom: var(--space-xs);
 }
-
-/* ===============================
-   11. Модальное окно и форма заявки
-   =============================== */
 
 .order-dialog {
   width: min(100% - 32px, 560px);
@@ -584,7 +519,6 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-/* Поле с ошибкой: атрибут выставляется из JavaScript */
 .order-form__input[aria-invalid="true"],
 .order-form__select[aria-invalid="true"],
 .order-form__textarea[aria-invalid="true"] {
@@ -626,18 +560,10 @@ a:focus-visible {
   background-color: var(--color-success-bg);
 }
 
-/* ===============================
-   12. Подвал
-   =============================== */
-
 .site-footer {
   padding: var(--space-lg);
   background-color: var(--color-surface);
 }
-
-/* ===============================
-   13. Карточка товара
-   =============================== */
 
 .product-details {
   display: grid;
@@ -645,13 +571,9 @@ a:focus-visible {
   gap: var(--space-xl);
   max-width: var(--container-width);
   margin: 0 auto var(--space-xl);
-  align-items: start; /* колонки не растягиваются по высоте друг друга */
+  align-items: start; 
 }
 
-/*
-  Белая «витрина» под фото: товарные снимки сняты на белом фоне,
-  поэтому рамка делает их частью страницы, а не белым пятном на бежевом.
-*/
 .product-details__gallery {
   padding: var(--space-lg);
   border: 1px solid var(--color-border);
@@ -666,7 +588,7 @@ a:focus-visible {
   height: auto;
   max-height: 420px;
   aspect-ratio: 1 / 1;
-  object-fit: contain; /* фото любых пропорций вписывается целиком, без обрезки */
+  object-fit: contain; 
 }
 
 .product-details__thumbs {
@@ -707,7 +629,6 @@ a:focus-visible {
   gap: var(--space-md);
 }
 
-/* Таблица */
 .product-table {
   width: 100%;
   border-collapse: collapse;
