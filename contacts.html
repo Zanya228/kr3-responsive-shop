@@ -15,9 +15,12 @@
   <link rel="stylesheet" href="css/theme.css">
   <link rel="stylesheet" href="css/dark.css">
   <link rel="stylesheet" href="css/chat.css">
+  <link rel="stylesheet" href="css/search.css">
   <script src="js/data.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/shop.js" defer></script>
+  <script src="js/search-index.js" defer></script>
+  <script src="js/search.js" defer></script>
   <script src="js/chat.js" defer></script>
 </head>
 <body id="top" class="contacts-page">
@@ -49,7 +52,7 @@
       <div class="contact-details__intro"><p class="about-eyebrow">ТЕХНИКА.ЕСТЬ · МОСКВА</p><h2>Ближе, чем кажется.</h2><p>Наш магазин работает онлайн: каталог, избранное и корзина доступны в любое время. Найдите подходящую технику, а вопросы о комплектации, доставке и получении укажите в обращении.</p><a class="button button--primary" href="catalog.html">Посмотреть каталог</a></div>
       <div class="contact-details__info"><h3>Перед обращением</h3><dl><div><dt>Город</dt><dd>Москва. Возможность доставки в ваш город уточняйте при обсуждении заказа.</dd></div><div><dt>Онлайн-заявки</dt><dd>Форму можно заполнить круглосуточно. Удобное время для связи укажите в комментарии.</dd></div><div><dt>Информация о заказе</dt><dd>Номер и состав сохранённого заказа доступны в <a href="account.html#history-title">личном кабинете</a>.</dd></div></dl></div>
     </section>
-    <section class="section faq"><h2 class="section__title">С чем можем помочь</h2><details class="faq__item"><summary class="faq__question">Не получается выбрать модель</summary><p class="faq__answer">Расскажите, для каких задач нужна техника, какой бюджет вы рассматриваете и какие функции особенно важны. Если уже нашли несколько вариантов, укажите их названия в заявке.</p></details><details class="faq__item"><summary class="faq__question">Есть вопрос по заказу</summary><p class="faq__answer">Укажите номер заказа, название товара и свой вопрос. Так в обращении будет вся необходимая информация. Посмотреть сохранённые заказы можно в личном кабинете.</p></details><details class="faq__item"><summary class="faq__question">Нужна помощь после покупки</summary><p class="faq__answer">В письме укажите модель устройства, номер заказа и опишите ситуацию. Если вопрос связан с неисправностью, приложите фотографии и расскажите, при каких условиях она проявляется.</p></details></section>
+    <section class="section faq"><h2 class="section__title">С чем можем помочь</h2><details class="faq__item" id="faq-answer-1"><summary class="faq__question">Не получается выбрать модель</summary><p class="faq__answer">Расскажите, для каких задач нужна техника, какой бюджет вы рассматриваете и какие функции особенно важны. Если уже нашли несколько вариантов, укажите их названия в заявке.</p></details><details class="faq__item" id="faq-answer-2"><summary class="faq__question">Есть вопрос по заказу</summary><p class="faq__answer">Укажите номер заказа, название товара и свой вопрос. Так в обращении будет вся необходимая информация. Посмотреть сохранённые заказы можно в личном кабинете.</p></details><details class="faq__item" id="faq-answer-3"><summary class="faq__question">Нужна помощь после покупки</summary><p class="faq__answer">В письме укажите модель устройства, номер заказа и опишите ситуацию. Если вопрос связан с неисправностью, приложите фотографии и расскажите, при каких условиях она проявляется.</p></details></section>
     <section class="support-cta section" id="feedback"><div><h2>Начнём с вашего вопроса</h2><p>Выберите тему обращения и оставьте контактные данные.</p></div><a class="button button--primary" href="order.html">Оставить заявку</a></section>
   </main>
 

@@ -39,7 +39,7 @@
       observer.unobserve(node);
     });
   }, { threshold: 0.1 });
-  document.querySelectorAll('.benefits__item, #popular .section-heading, #popular .product-card, .categories .section-heading, .category-tile, .info-box__title, .review-card, .faq').forEach(node => observer.observe(node));
+  document.querySelectorAll('.benefits__item, #popular .section-heading, #popular .product-card, .categories .section-heading, .category-tile, .home-story, .home-shopping .section-heading, .home-shopping__grid > article, .home-guide .section-heading, .home-guide__grid > article, .home-club, .info-box__title, .review-card, .faq').forEach(node => observer.observe(node));
   reducedMotion.addEventListener('change', event => {
     if (event.matches) {
       animations.forEach(animation => animation.cancel());
