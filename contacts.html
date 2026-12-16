@@ -2,25 +2,35 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <script src="js/theme.js"></script>
+  <link rel="icon" type="image/svg+xml" href="images/store-icon.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Контактная информация учебного интернет-магазина.">
+  <meta name="description" content="Контактная информация интернет-магазина «Техника.есть».">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Учебный интернет-магазин">
-  <meta property="og:description" content="Учебный frontend-проект интернет-магазина.">
-  <title>Контакты — Учебный интернет-магазин</title>
+  <meta property="og:title" content="Техника.есть">
+  <meta property="og:description" content="Интернет-магазин техники и электроники «Техника.есть».">
+  <title>Контакты — Техника.есть</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/dark.css">
+  <link rel="stylesheet" href="css/chat.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <script src="js/chat.js" defer></script>
 </head>
-<body id="top">
+<body id="top" class="contacts-page">
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">Техника.есть</a>
+      <a class="site-header__logo" href="index.html"><img class="site-header__icon" src="images/store-icon.svg" alt="" width="40" height="40"><span>Техника<span class="brand-accent">.есть</span></span></a>
 
       <nav class="site-nav" aria-label="Основная навигация">
         <ul class="site-nav__list">
           <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
           <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="loyalty.html">Программа лояльности</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="about.html">О нас</a></li>
           <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
         </ul>
       </nav>
@@ -28,39 +38,50 @@
   </header>
 
   <main class="page">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-      <ol class="breadcrumbs__list">
-        <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
-        <li class="breadcrumbs__item"><span class="breadcrumbs__current" aria-current="page">Контакты</span></li>
-      </ol>
-    </nav>
-
-    <section class="section">
-      <h1 class="section__title">Контакты</h1>
-      <p class="section__text">
-        Здесь размещается контактная информация учебного интернет-магазина.
-      </p>
-
-      <ul class="contacts-list">
-        <li class="contacts-list__item">Телефон: +7 (900) 000-00-00</li>
-        <li class="contacts-list__item">E-mail: info@example.com</li>
-        <li class="contacts-list__item">Адрес: г. Москва, учебный проект</li>
-      </ul>
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><ol class="breadcrumbs__list"><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li><li class="breadcrumbs__item"><span class="breadcrumbs__current" aria-current="page">Контакты</span></li></ol></nav>
+    <div class="personal-page-heading"><h1>Давайте на связи</h1><p>Поможем разобраться в технике, уточнить детали заказа и найти подходящее решение.</p></div>
+    <section class="contact-channels section" aria-label="Способы связи">
+      <article class="contact-channel"><span class="contact-channel__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 3 3 5-2 2c1 3 3 5 6 6l2-2 5 3c-1 4-3 5-6 4C8 19 5 16 3 9 2 6 3 4 7 3Z"/></svg></span><h2>Позвонить</h2><p>Обсудить выбор модели и задать вопросы о заказе.</p><a class="contact-channel__link" href="tel:+79000000000">+7 (900) 000-00-00</a></article>
+      <article class="contact-channel"><span class="contact-channel__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg></span><h2>Написать письмо</h2><p>Отправить подробный вопрос или информацию по обращению.</p><a class="contact-channel__link" href="mailto:info@example.com">info@example.com</a></article>
+      <article class="contact-channel"><span class="contact-channel__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11a8 8 0 0 1-8 8H7l-4 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z"/><path d="M7 8h10M7 12h7"/></svg></span><h2>Оставить заявку</h2><p>Рассказать о своих задачах и указать удобные контакты.</p><a class="contact-channel__link" href="order.html">Заполнить форму</a></article>
     </section>
-
-    <section class="section" id="feedback">
-      <h2 class="section__title">Обратная связь</h2>
-      <p class="section__text">
-        Для заказа товара или консультации заполните форму заявки.
-      </p>
-      <a class="button button--primary" href="order.html">Перейти к форме</a>
+    <section class="contact-details section">
+      <div class="contact-details__intro"><p class="about-eyebrow">ТЕХНИКА.ЕСТЬ · МОСКВА</p><h2>Ближе, чем кажется.</h2><p>Наш магазин работает онлайн: каталог, избранное и корзина доступны в любое время. Найдите подходящую технику, а вопросы о комплектации, доставке и получении укажите в обращении.</p><a class="button button--primary" href="catalog.html">Посмотреть каталог</a></div>
+      <div class="contact-details__info"><h3>Перед обращением</h3><dl><div><dt>Город</dt><dd>Москва. Возможность доставки в ваш город уточняйте при обсуждении заказа.</dd></div><div><dt>Онлайн-заявки</dt><dd>Форму можно заполнить круглосуточно. Удобное время для связи укажите в комментарии.</dd></div><div><dt>Информация о заказе</dt><dd>Номер и состав сохранённого заказа доступны в <a href="account.html#history-title">личном кабинете</a>.</dd></div></dl></div>
     </section>
+    <section class="section faq"><h2 class="section__title">С чем можем помочь</h2><details class="faq__item"><summary class="faq__question">Не получается выбрать модель</summary><p class="faq__answer">Расскажите, для каких задач нужна техника, какой бюджет вы рассматриваете и какие функции особенно важны. Если уже нашли несколько вариантов, укажите их названия в заявке.</p></details><details class="faq__item"><summary class="faq__question">Есть вопрос по заказу</summary><p class="faq__answer">Укажите номер заказа, название товара и свой вопрос. Так в обращении будет вся необходимая информация. Посмотреть сохранённые заказы можно в личном кабинете.</p></details><details class="faq__item"><summary class="faq__question">Нужна помощь после покупки</summary><p class="faq__answer">В письме укажите модель устройства, номер заказа и опишите ситуацию. Если вопрос связан с неисправностью, приложите фотографии и расскажите, при каких условиях она проявляется.</p></details></section>
+    <section class="support-cta section" id="feedback"><div><h2>Начнём с вашего вопроса</h2><p>Выберите тему обращения и оставьте контактные данные.</p></div><a class="button button--primary" href="order.html">Оставить заявку</a></section>
   </main>
 
   <footer class="site-footer">
-    <p class="site-footer__text">&copy; 2026 Учебный проект. Все права защищены.</p>
-    <p class="site-footer__text">Дисциплина: Фронтенд и бэкенд разработка</p>
-  <a class="scroll-top" href="#top" aria-label="Наверх">↑</a>
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="site-footer__logo" href="index.html"><img src="images/store-icon.svg" alt="" width="36" height="36"><span>Техника<span class="brand-accent">.есть</span></span></a>
+        <p>Техника, электроника и всё для вашего ритма.</p>
+        <a class="button button--secondary" href="order.html">Оставить заявку</a>
+      </div>
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="index.html#popular">Популярные товары</a>
+        <a href="index.html#categories">Категории</a>
+        <a href="index.html#faq">Вопросы и ответы</a>
+        <a href="loyalty.html">Программа лояльности</a>
+        <a href="about.html">О нас</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <div class="site-footer__contacts">
+        <h2>Контакты</h2>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>г. Москва</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 3 3 5-2 2c1 3 3 5 6 6l2-2 5 3c-1 4-3 5-6 4C8 19 5 16 3 9 2 6 3 4 7 3Z"/></svg><a href="tel:+79000000000">+7 (900) 000-00-00</a></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Онлайн-заявки — круглосуточно</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><a href="mailto:info@example.com">info@example.com</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__bottom">© 2026 Техника.есть. Все права защищены.</div>
+    </div>
+    <a class="scroll-top" href="#top" aria-label="Наверх" aria-hidden="true" tabindex="-1" inert><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 11 6-6 6 6M6 19l6-6 6 6"/></svg></a>
   </footer>
 
 </body>

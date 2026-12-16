@@ -20,16 +20,16 @@ function getProductStatus(item) {
 function getShortDescription(item) {
   return `${item.shortTitle} — ${formatPrice(item.price)}. ${getProductStatus(item)}.`;
 }
-const practiceProduct = { ...products.ps5, discountPercent: 10 };
-const discountAmount = calculateDiscount(practiceProduct.price, practiceProduct.discountPercent);
-const discountedPrice = practiceProduct.price - discountAmount;
-console.group('Практическая работа 15');
-console.log('Объект товара:', practiceProduct);
-console.log('Цена:', formatPrice(practiceProduct.price));
+const priceExample = { ...products.ps5, discountPercent: 10 };
+const discountAmount = calculateDiscount(priceExample.price, priceExample.discountPercent);
+const discountedPrice = priceExample.price - discountAmount;
+console.group('Расчёт стоимости товара');
+console.log('Объект товара:', priceExample);
+console.log('Цена:', formatPrice(priceExample.price));
 console.log('Скидка:', formatPrice(discountAmount));
 console.log('Цена со скидкой:', formatPrice(discountedPrice));
-console.log('Статус:', getProductStatus(practiceProduct));
-console.log('Краткое описание:', getShortDescription(practiceProduct));
+console.log('Статус:', getProductStatus(priceExample));
+console.log('Краткое описание:', getShortDescription(priceExample));
 console.groupEnd();
 const orderDialog = document.getElementById('order-dialog');
 const orderForm = document.getElementById('order-form');
@@ -70,3 +70,18 @@ orderForm?.addEventListener('submit', (event) => {
     successMessage.focus();
   }
 });
+
+(() => {
+  const button = document.querySelector('.scroll-top');
+  if (!button) return;
+  const updateScrollTop = () => {
+    const visible = window.scrollY > 0;
+    button.classList.toggle('scroll-top--visible', visible);
+    button.inert = !visible;
+    button.tabIndex = visible ? 0 : -1;
+    button.setAttribute('aria-hidden', String(!visible));
+  };
+  window.addEventListener('scroll', updateScrollTop, { passive: true });
+  window.addEventListener('pageshow', updateScrollTop);
+  updateScrollTop();
+})();

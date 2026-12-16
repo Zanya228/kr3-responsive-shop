@@ -1,7 +1,7 @@
 const productId = new URLSearchParams(window.location.search).get('id');
 const product = products[productId] || products.ps5;
 
-document.title = `${product.title} — Учебный интернет-магазин`;
+document.title = `${product.title} — Техника.есть`;
 
 document.querySelector('.breadcrumbs__current').textContent = product.shortTitle;
 document.querySelector('.product-details__title').textContent = product.title;
@@ -11,9 +11,9 @@ document.getElementById('product-description').textContent = product.description
 
 const productImage = document.querySelector('.product-details__image');
 const imageBase = product.image.replace(/\.[^.]+$/, '');
-productImage.sizes = '(min-width: 1164px) 484px, (min-width: 768px) calc((100vw - 196px) / 2), calc(100vw - 66px)';
-productImage.srcset = `${imageBase}-320.jpg 320w, ${imageBase}-600.jpg 600w`;
-productImage.src = `${imageBase}-600.jpg`;
+productImage.sizes = '(min-width: 1304px) 554px, (min-width: 768px) calc((100vw - 196px) / 2), calc(100vw - 82px)';
+productImage.srcset = `${imageBase}-320.webp 320w, ${imageBase}-600.webp 600w`;
+productImage.src = `${imageBase}-600.webp`;
 productImage.alt = product.title;
 productImage.width = product.imageWidth;
 productImage.height = product.imageHeight;
