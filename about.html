@@ -2,7 +2,6 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <script src="js/theme.js"></script>
   <link rel="icon" type="image/svg+xml" href="images/store-icon.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="О магазине «Техника.есть»: электроника для работы, отдыха и дома, наш подход к выбору техники и сервису.">
@@ -10,105 +9,11 @@
   <meta property="og:title" content="О нас — Техника.есть">
   <meta property="og:description" content="Интернет-магазин техники и электроники «Техника.есть».">
   <title>О нас — Техника.есть</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/theme.css">
-  <link rel="stylesheet" href="css/dark.css">
-  <link rel="stylesheet" href="css/chat.css">
-  <link rel="stylesheet" href="css/search.css">
-  <script src="js/data.js" defer></script>
-  <script src="js/main.js" defer></script>
-  <script src="js/shop.js" defer></script>
-  <script src="js/search-index.js" defer></script>
-  <script src="js/search.js" defer></script>
-  <script src="js/chat.js" defer></script>
+
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem("tech-shop-theme") === "dark" ? "dark" : "light"; } catch { document.documentElement.dataset.theme = "light"; }</script>
 </head>
-<body id="top" class="about-page">
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html"><img class="site-header__icon" src="images/store-icon.svg" alt="" width="40" height="40"><span>Техника<span class="brand-accent">.есть</span></span></a>
-
-      <nav class="site-nav" aria-label="Основная навигация">
-        <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="loyalty.html">Программа лояльности</a></li>
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="about.html" aria-current="page">О нас</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main class="page">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки"><ol class="breadcrumbs__list"><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li><li class="breadcrumbs__item"><span class="breadcrumbs__current" aria-current="page">О нас</span></li></ol></nav>
-    <section class="about-hero section">
-      <div class="about-hero__content">
-        <p class="about-eyebrow">О МАГАЗИНЕ ТЕХНИКА.ЕСТЬ</p>
-        <h1>Техника, с которой<br>жить удобнее.</h1>
-        <p>Работать над большим проектом, слушать любимую музыку, проводить вечер за игрой или освободить время от домашних дел — для каждого ритма найдётся своя техника.</p>
-        <a class="button button--primary" href="catalog.html">Найти свою технику</a>
-      </div>
-      <div class="about-hero__visual" aria-hidden="true">
-        <div class="about-hero__photo about-hero__photo--laptop"><img src="images/product-2-cutout-600.webp" alt="" width="600" height="400"></div>
-        <div class="about-hero__photo about-hero__photo--audio"><img src="images/product-3-cutout-320.webp" alt="" width="600" height="600"></div>
-        <span class="about-hero__note">Для работы. Для дома. Для себя.</span>
-      </div>
-    </section>
-    <section class="about-intro section">
-      <h2>Выбирать проще,<br>когда всё понятно.</h2>
-      <div><p>«Техника.есть» — интернет-магазин электроники и бытовой техники. Мы объединяем в одном каталоге устройства для повседневных задач: от ноутбука и наушников до холодильника и робота-пылесоса.</p><p>Наш подход — говорить о технике понятным языком. Краткое описание помогает сориентироваться, а фотографии и характеристики на странице товара — разобраться в деталях и выбрать то, что подходит именно вам.</p></div>
-    </section>
-    <section class="section">
-      <div class="section-heading"><h2 class="section__title">Для разных сторон жизни</h2><span class="section-caption">Всё важное в одном месте</span></div>
-      <div class="about-directions">
-        <a class="about-direction" href="catalog.html?category=laptop"><img src="images/product-2-cutout-320.webp" alt="Ноутбук Redmi Book" width="600" height="400" loading="lazy"><h3>Работать и создавать</h3><p>Ноутбуки для идей, новых навыков и ежедневных задач.</p><span>Выбрать ноутбук</span></a>
-        <a class="about-direction" href="catalog.html?category=ps5"><img src="images/product-1-cutout-320.webp" alt="Игровая консоль Sony PlayStation 5" width="600" height="580" loading="lazy"><h3>Отдыхать с удовольствием</h3><p>Консоли и наушники для любимых игр, музыки и вечеров дома.</p><span>Посмотреть консоли</span></a>
-        <a class="about-direction" href="catalog.html?category=vacuum"><img src="images/robot-cutout-320.webp" alt="Робот-пылесос Dreame" width="600" height="492" loading="lazy"><h3>Заботиться о доме</h3><p>Бытовая техника, которая берёт часть повседневных дел на себя.</p><span>Выбрать технику для уборки</span></a>
-      </div>
-    </section>
-    <section class="about-values section">
-      <div class="section-heading"><h2 class="section__title">Что для нас важно</h2></div>
-      <div class="about-values__grid">
-        <article><span class="about-value-icon" aria-hidden="true">✓</span><h3>Понятная информация</h3><p>Цена, основные функции и характеристики — рядом с товаром. Важные детали легко найти и сопоставить со своими задачами.</p></article>
-        <article><span class="about-value-icon" aria-hidden="true">♡</span><h3>Выбор в вашем темпе</h3><p>Сохраняйте понравившиеся товары в избранное, возвращайтесь к ним и собирайте корзину, когда будете готовы.</p></article>
-        <article><svg class="about-value-icon" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 13v-2a8 8 0 0 1 16 0v2M3 12h4v7H3zM17 12h4v7h-4zM17 19c0 2-2 2-5 2"/></svg><h3>Внимание к вопросам</h3><p>Не уверены, какая модель подойдёт? Опишите свои задачи в заявке — так проще обсудить выбор и уточнить детали.</p></article>
-      </div>
-    </section>
-    <section class="about-cta section"><div><p class="about-eyebrow">НАЧНЁМ С ВАШИХ ЗАДАЧ</p><h2>Нужна помощь с выбором?</h2><p>Расскажите, какую технику ищете и что для вас важно.</p></div><div class="about-cta__actions"><a class="button button--primary" href="order.html">Оставить заявку</a><a class="button button--secondary" href="contacts.html">Контакты магазина</a></div></section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="site-footer__inner">
-      <div class="site-footer__brand">
-        <a class="site-footer__logo" href="index.html"><img src="images/store-icon.svg" alt="" width="36" height="36"><span>Техника<span class="brand-accent">.есть</span></span></a>
-        <p>Техника, электроника и всё для вашего ритма.</p>
-        
-      </div>
-      <nav class="site-footer__nav" aria-label="Навигация в подвале">
-        <a href="index.html">Главная</a>
-        <a href="catalog.html">Каталог</a>
-        <a href="loyalty.html">Программа лояльности</a>
-        <a href="about.html">О нас</a>
-        <a href="contacts.html">Контакты</a>
-      </nav>
-      <div class="site-footer__contacts">
-        <h2>Контакты</h2>
-        <ul>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>г. Москва, Цветной бульвар, д. 2</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Приём звонков: 9:00–19:00</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 3 3 5-2 2c1 3 3 5 6 6l2-2 5 3c-1 4-3 5-6 4C8 19 5 16 3 9 2 6 3 4 7 3Z"/></svg><a href="tel:+79000000000">+7 (900) 000-00-00</a></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><a href="mailto:info@example.com">info@example.com</a></li>
-        </ul>
-        <div class="site-footer__socials" aria-label="Социальные сети">
-          <a href="https://t.me/tehnika_est_placeholder_8f4c2" target="_blank" rel="noopener noreferrer" aria-label="Telegram — открыть в новой вкладке"><span class="social-icon social-icon--telegram"><img src="images/telegram-icon.png" alt="" width="40" height="40" loading="lazy" decoding="async"></span>Telegram</a>
-          <a href="https://max.ru/tehnika_est_placeholder_8f4c2" target="_blank" rel="noopener noreferrer" aria-label="MAX — открыть в новой вкладке"><span class="social-icon social-icon--max"><img src="images/max-icon.png" alt="" width="24" height="24" loading="lazy" decoding="async"></span>MAX</a>
-        </div>
-      </div>
-      <div class="site-footer__bottom">© 2026 Техника.есть. Все права защищены.</div>
-    </div>
-    <a class="scroll-top" href="#top" aria-label="Наверх" aria-hidden="true" tabindex="-1" inert><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 11 6-6 6 6M6 19l6-6 6 6"/></svg></a>
-  </footer>
-
+<body id="top">
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
