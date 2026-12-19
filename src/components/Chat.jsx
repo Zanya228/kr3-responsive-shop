@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { useChat } from "../hooks/useChat.js";
 
-function ChatMessages({ messages, busy, open }) {
+function ChatMessages({ messages, open }) {
   const ref = useRef(null);
   useEffect(() => {
     const node = ref.current;
@@ -14,40 +14,28 @@ function ChatMessages({ messages, busy, open }) {
         ],
         { duration: 250, easing: "ease-out" },
       );
-  }, [messages, busy, open]);
+  }, [messages, open]);
   return (
     <div
       className="chat-messages"
       id="chat-messages"
       role="log"
-      aria-label="Переписка с помощником"
+      aria-label="Сообщения в поддержку"
       aria-live="polite"
       aria-relevant="additions"
       ref={ref}
     >
       {messages.map((message) => (
         <div
-          className={`chat-message chat-message--${message.author}`}
+          className="chat-message chat-message--user"
           key={message.id}
         >
           <span className="chat-message__author">
-            {message.author === "user" ? "Вы" : "Помощник"}
+            Вы
           </span>
           <p>{message.text}</p>
-          {message.link && <a href={message.link.href}>{message.link.label}</a>}
         </div>
       ))}
-      {busy && (
-        <div
-          className="chat-typing"
-          role="status"
-          aria-label="Помощник готовит ответ"
-        >
-          <span aria-hidden="true" />
-          <span aria-hidden="true" />
-          <span aria-hidden="true" />
-        </div>
-      )}
     </div>
   );
 }
@@ -88,8 +76,8 @@ export function Chat() {
             </svg>
           </span>
           <div>
-            <h2 id={"chat-title"}>{"Помощник Техника.есть"}</h2>
-            <p>{"Автоматические подсказки"}</p>
+            <h2 id={"chat-title"}>{"Поддержка Техника.есть"}</h2>
+            <p>{"Чат с поддержкой"}</p>
           </div>
           <button
             className={"chat-close"}
@@ -101,32 +89,32 @@ export function Chat() {
             {"×"}
           </button>
         </header>
-        <ChatMessages messages={c.messages} busy={c.busy} open={c.open} />
+        <ChatMessages messages={c.messages} open={c.open} />
         <div className={"chat-quick"} aria-label={"Быстрые вопросы"}>
           <button
             type={"button"}
-            disabled={c.busy}
+
             onClick={() => c.send("Как заказать?")}
           >
             {"Как заказать?"}
           </button>
           <button
             type={"button"}
-            disabled={c.busy}
+
             onClick={() => c.send("Доставка")}
           >
             {"Доставка"}
           </button>
           <button
             type={"button"}
-            disabled={c.busy}
+
             onClick={() => c.send("Бонусы")}
           >
             {"Бонусы"}
           </button>
           <button
             type={"button"}
-            disabled={c.busy}
+
             onClick={() => c.send("Каталог")}
           >
             {"Каталог"}
@@ -159,7 +147,7 @@ export function Chat() {
             type={"submit"}
             aria-label={"Отправить сообщение"}
             title={"Отправить"}
-            disabled={c.busy}
+
           >
             <svg
               width={"22"}
@@ -182,17 +170,11 @@ export function Chat() {
         id={"chat-launcher"}
         type={"button"}
         aria-controls={"chat-panel"}
-        title={"Чат с помощником"}
+        title={"Чат с поддержкой"}
         ref={c.launcherRef}
         onClick={() => c.setOpen(!c.open)}
         aria-expanded={c.open}
-        aria-label={
-          c.open
-            ? "Закрыть чат"
-            : c.unread
-              ? "Открыть чат с помощником. Новое сообщение"
-              : "Открыть чат с помощником"
-        }
+        aria-label={c.open ? "Закрыть чат" : "Открыть чат с поддержкой"}
       >
         <svg
           className={"chat-launcher__bubble"}
@@ -215,14 +197,6 @@ export function Chat() {
         </svg>
         <span className={"chat-launcher__cross"} aria-hidden={"true"}>
           {"×"}
-        </span>
-        <span
-          className={"chat-unread"}
-          id={"chat-unread"}
-          aria-hidden={"true"}
-          hidden={!c.unread}
-        >
-          {"1"}
         </span>
       </button>
     </div>
